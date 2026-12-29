@@ -2,6 +2,7 @@ import React from 'react'
 import Crud from './images/Crud.jpg'
 import suduko from './images/suduko.png'
 import chatApp from './images/chatApp.png'
+import codeEditor from './images/codeEditor.svg'
 
 function Project() {
   const projects = [
@@ -10,6 +11,12 @@ function Project() {
       description: 'A full-stack e-commerce experience with product browsing and cart flows.',
       image: 'https://149449856.v2.pressablecdn.com/wp-content/uploads/2017/11/Ecommerce-BTL.jpg',
       href: 'https://ecommerce-cyan-nine.vercel.app/',
+    },
+    {
+      title: "Ravi's Code Editor",
+      description: 'A full-stack code workspace with Monaco editing, multi-language execution, static analysis, complexity insights, and AI-style suggestions.',
+      image: codeEditor,
+      href: "https://code-editor-frontend-sandy.vercel.app/",
     },
     {
       title: 'Smart Chat App',

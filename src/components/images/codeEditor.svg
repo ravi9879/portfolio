@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#111513"/>
+  <rect y="0" width="1200" height="62" fill="#141815"/>
+  <rect y="61" width="1200" height="2" fill="#292f2b"/>
+  <rect x="20" y="18" width="27" height="27" rx="7" fill="#262f20" stroke="#697e55"/>
+  <path d="M31 25l-6 6 6 6M37 25l6 6-6 6M35 23l-3 16" fill="none" stroke="#c9f27a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="57" y="36" fill="#e5eae5" font-family="Arial,sans-serif" font-size="18" font-weight="700">RAVI'S CODE EDITOR</text>
+  <rect x="55" y="82" width="225" height="584" rx="5" fill="#151916" stroke="#292f2b"/>
+  <text x="76" y="111" fill="#98a299" font-family="Arial,sans-serif" font-size="11" font-weight="700">EXPLORER</text>
+  <text x="76" y="148" fill="#cbd4ca" font-family="Arial,sans-serif" font-size="12" font-weight="700">UNTITLED-PROJECT</text>
+  <rect x="70" y="169" width="195" height="31" rx="4" fill="#242d27"/>
+  <text x="88" y="189" fill="#e5ece5" font-family="Arial,sans-serif" font-size="12">duplicateFinder.js</text>
+  <text x="88" y="226" fill="#9ca69d" font-family="Arial,sans-serif" font-size="12">mergeSort.js</text>
+  <text x="88" y="263" fill="#9ca69d" font-family="Arial,sans-serif" font-size="12">apiRoutes.js</text>
+  <rect x="300" y="82" width="555" height="584" rx="5" fill="#1b1f1d" stroke="#292f2b"/>
+  <rect x="300" y="82" width="555" height="38" fill="#151916"/>
+  <rect x="300" y="82" width="172" height="38" fill="#1b1f1d"/>
+  <rect x="300" y="82" width="172" height="2" fill="#c9f27a"/>
+  <text x="320" y="106" fill="#d4ddd5" font-family="Arial,sans-serif" font-size="12">duplicateFinder.js</text>
+  <rect x="775" y="92" width="62" height="24" rx="4" fill="#c9f27a"/>
+  <text x="789" y="109" fill="#182015" font-family="Arial,sans-serif" font-size="11" font-weight="700">RUN</text>
+  <g font-family="monospace" font-size="14">
+    <text x="330" y="160" fill="#7f8b82">1</text><text x="355" y="160" fill="#c9d4ca">function findDuplicates(numbers) {</text>
+    <text x="330" y="190" fill="#7f8b82">2</text><text x="355" y="190" fill="#7f8b82">// Write your code here</text>
+    <text x="330" y="220" fill="#7f8b82">3</text><text x="355" y="220" fill="#c9d4ca">const seen = new Set();</text>
+    <text x="330" y="250" fill="#7f8b82">4</text><text x="355" y="250" fill="#c9d4ca">const duplicates = new Set();</text>
+    <text x="330" y="280" fill="#7f8b82">5</text><text x="355" y="280" fill="#c9d4ca">for (const value of numbers) {</text>
+    <text x="330" y="310" fill="#7f8b82">6</text><text x="355" y="310" fill="#c9d4ca">if (seen.has(value)) duplicates.add(value);</text>
+    <text x="330" y="340" fill="#7f8b82">7</text><text x="355" y="340" fill="#c9d4ca">seen.add(value);</text>
+    <text x="330" y="370" fill="#7f8b82">8</text><text x="355" y="370" fill="#c9d4ca">}</text>
+    <text x="330" y="400" fill="#7f8b82">9</text><text x="355" y="400" fill="#c9d4ca">return [...duplicates];</text>
+    <text x="330" y="430" fill="#7f8b82">10</text><text x="355" y="430" fill="#c9d4ca">}</text>
+  </g>
+  <rect x="875" y="82" width="280" height="584" rx="5" fill="#151916" stroke="#292f2b"/>
+  <text x="897" y="111" fill="#98a299" font-family="Arial,sans-serif" font-size="10" font-weight="700">CODE INSIGHT</text>
+  <text x="897" y="145" fill="#eff3ed" font-family="Arial,sans-serif" font-size="21" font-weight="700">Make it better.</text>
+  <rect x="897" y="166" width="236" height="39" rx="5" fill="#c9f27a"/>
+  <text x="958" y="191" fill="#182015" font-family="Arial,sans-serif" font-size="12" font-weight="700">ANALYZE CODE</text>
+  <rect x="897" y="225" width="236" height="105" rx="5" fill="#1b211d" stroke="#303832"/>
+  <text x="915" y="250" fill="#98a398" font-family="Arial,sans-serif" font-size="9" font-weight="700">COMPLEXITY</text>
+  <text x="915" y="291" fill="#dce7d9" font-family="Arial,sans-serif" font-size="23" font-weight="700">O(n)</text>
+  <text x="1015" y="291" fill="#dce7d9" font-family="Arial,sans-serif" font-size="23" font-weight="700">O(n)</text>
+  <text x="915" y="312" fill="#7c877d" font-family="Arial,sans-serif" font-size="9">runtime</text>
+  <text x="1015" y="312" fill="#7c877d" font-family="Arial,sans-serif" font-size="9">memory</text>
+  <text x="897" y="360" fill="#98a398" font-family="Arial,sans-serif" font-size="9" font-weight="700">ISSUES</text>
+  <rect x="897" y="375" width="236" height="62" rx="5" fill="#1a201c" stroke="#303731"/>
+  <circle cx="917" cy="399" r="9" fill="#24352c"/>
+  <path d="M913 399l3 3 6-7" fill="none" stroke="#68d8b0" stroke-width="2"/>
+  <text x="934" y="397" fill="#dce4dc" font-family="Arial,sans-serif" font-size="11" font-weight="700">No obvious issues found</text>
+  <text x="934" y="417" fill="#879188" font-family="Arial,sans-serif" font-size="9">Static checks completed</text>
+  <rect x="897" y="456" width="236" height="62" rx="5" fill="#20271e" stroke="#718755"/>
+  <text x="915" y="479" fill="#dce5db" font-family="Arial,sans-serif" font-size="11" font-weight="700">Track seen values</text>
+  <text x="915" y="498" fill="#8c978d" font-family="Arial,sans-serif" font-size="9">Use a Set for linear-time scanning.</text>
+</svg>
