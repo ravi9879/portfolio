@@ -58,7 +58,7 @@ function Portfolio() {
           </button>
           <button className='hover_button' onClick={connect} >Connect To Me</button>
           <footer>
-            <a href='https://www.linkedin.com/ravi-prasad-gupta'><img src={linkedin} alt={linkedin} className='all' /></a>
+            <a href='https://www.linkedin.com/in/ravi-prasad-gupta/'><img src={linkedin} alt={linkedin} className='all' /></a>
             <a href='https://www.instagram.com/ravigupta7727/?hl=en'><img src={insta} alt={insta} className='all' /></a>
             <a href='https://www.facebook.com/profile.php?id=100014389154807'><img src={fb} alt={fb} className='all' /></a>
             <a href='https://github.com/ravi9879'><img src={github} alt={github} className='all' /></a>
