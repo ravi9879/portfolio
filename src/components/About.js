@@ -6,8 +6,8 @@ function About() {
   console.log(location);
   return (
     <>
-      <div className='box'>
-        <img src={image} alt={image} className='pro' id='image' />
+      <div className='box about-page'>
+        <img src={image} alt="Ravi Prasad Gupta" className='pro' id='image' />
         <div className='about'>
           <h4>I am a Software Engineer at <span>Zenarate India Private Limited</span> and a <span>B.Tech</span> graduate in <span>Mathematics and Computing</span> from <span>Delhi Technological University (DTU'26)</span>.</h4>
 

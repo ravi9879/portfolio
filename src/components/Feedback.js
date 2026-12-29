@@ -47,9 +47,9 @@ function Feedback() {
 
       <div className='data-box' > 
         {loading ? (
-          <div className="flex justify-center items-center py-10">
-            <div className="animate-spin rounded-full h-12 w-12 border-t-4 border-blue-500 border-solid"></div>
-            <span className="ml-4 text-blue-600 font-semibold text-lg">Loading feedback...</span>
+          <div className="feedback-loading">
+            <div className="feedback-spinner"></div>
+            <span>Loading feedback...</span>
           </div>
         ) : (
         <table>
@@ -78,13 +78,28 @@ function Feedback() {
         </table>
         )}
       </div>
-      <form onSubmit={se} className='flex-2' id='feed-box'>
-        <h3>Give Your Feedback </h3>
-        <p>Name : <input name='name' placeholder="enter your name " id='name' ></input></p>
-        <p>Email ID : <input type="text" name='email' placeholder="enter your email " id='email' /></p>
-        <p>Feedback : <br></br><textarea name='feedback' placeholder="enter your Feedback " id='feed' cols="30" rows="5"></textarea></p>
-        <button className='hover_button'>Submit</button>
-      </form>  
+      <div className="feedback-page">
+        <div className="feedback-intro">
+          <h1>Feedback</h1>
+          <p>Share your experience or suggest improvements for the portfolio.</p>
+        </div>
+        <form onSubmit={se} id='feed-box'>
+          <h3>Give your feedback</h3>
+          <div className="form-field">
+            <label htmlFor="name">Name</label>
+            <input name='name' placeholder="Your name" id='name' required />
+          </div>
+          <div className="form-field">
+            <label htmlFor="email">Email ID</label>
+            <input type="email" name='email' placeholder="you@example.com" id='email' required />
+          </div>
+          <div className="form-field">
+            <label htmlFor="feed">Feedback</label>
+            <textarea name='feedback' placeholder="Your feedback" id='feed' rows="5" required></textarea>
+          </div>
+          <button className='hover_button' type="submit">Submit</button>
+        </form>
+      </div>
     </>
 
   )

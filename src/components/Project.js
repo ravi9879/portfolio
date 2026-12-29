@@ -4,31 +4,51 @@ import suduko from './images/suduko.png'
 import chatApp from './images/chatApp.png'
 
 function Project() {
+  const projects = [
+    {
+      title: 'Delhi-Cart',
+      description: 'A full-stack e-commerce experience with product browsing and cart flows.',
+      image: 'https://149449856.v2.pressablecdn.com/wp-content/uploads/2017/11/Ecommerce-BTL.jpg',
+      href: 'https://ecommerce-cyan-nine.vercel.app/',
+    },
+    {
+      title: 'Smart Chat App',
+      description: 'A real-time chat application for quick and simple conversations.',
+      image: chatApp,
+      href: 'https://dtu-chat.vercel.app/',
+    },
+    {
+      title: 'School App',
+      description: 'A CRUD application for managing school-related records.',
+      image: Crud,
+      href: 'https://crud-one-hazel.vercel.app/',
+    },
+    {
+      title: 'Sudoku Solver',
+      description: 'A Sudoku solving application built around backtracking logic.',
+      image: suduko,
+      href: 'https://suduko-three.vercel.app/',
+    },
+  ];
+
   return (
     <> 
       <div className='project'>
-        <ol>
-          <li>Delhi-Cart</li> 
-          <img src="https://149449856.v2.pressablecdn.com/wp-content/uploads/2017/11/Ecommerce-BTL.jpg" alt ='' className='pro' />
-          <button className='hover_button' style={{ "width": "100%" }}>
-            <a href='https://ecommerce-cyan-nine.vercel.app/'>Visit The Page</a>
-          </button>
-          <li>Smart Chat App</li> 
-          <img src={chatApp} alt ={chatApp} className='pro' />
-          <button className='hover_button' style={{ "width": "100%" }}>
-            <a href='https://dtu-chat.vercel.app/'>Visit The Page</a>
-          </button>
-          <li>School App</li>
-          <img src={Crud} alt={Crud} className='pro' />
-          <button style={{ "width": "100%" }} className='hover_button'>
-            <a href='https://crud-one-hazel.vercel.app/'>Visit The Page</a>  
-          </button>
-          <li>Suduko Solver</li>
-          <img src={suduko} alt={suduko} className='pro' />
-          <button className='hover_button' style={{ "width": "100%" }}>
-            <a href='https://suduko-three.vercel.app/'>Visit The Page</a>
-          </button>
-        </ol>
+        <h1 className="page-title">Projects</h1>
+        <div className="project-grid">
+          {projects.map(project => (
+            <article className="project-card" key={project.title}>
+              <img src={project.image} alt={`${project.title} preview`} />
+              <div className="project-card-content">
+                <h2>{project.title}</h2>
+                <p>{project.description}</p>
+                <button className='hover_button'>
+                  <a href={project.href} target="_blank" rel="noreferrer">Visit the page</a>
+                </button>
+              </div>
+            </article>
+          ))}
+        </div>
       </div>
     </>
   )

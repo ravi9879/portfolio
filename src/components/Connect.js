@@ -29,13 +29,28 @@ function Connect() {
 
   return (
     <>
-      <form onSubmit={se} className='flex-2'> 
-        <h1>Enter Your Details </h1>
-        <p>Name : <input type="text" name='name' placeholder="enter your name " id='name' /></p>
-        <p>Email ID : <input type="text" name='email' placeholder="enter your email"  id='email' /></p>
-        <p>Mobile No : <input type="text" name='no' placeholder="enter your mobile no " id='num' /></p>
-        <button className='hover_button' >Submit</button>
-      </form>
+      <div className="connect-page">
+        <div className="connect-intro">
+          <h1>Let’s connect</h1>
+          <p>Share your details and I’ll get back to you shortly.</p>
+        </div>
+        <form onSubmit={se} className='form-card'>
+          <h1>Enter your details</h1>
+          <div className="form-field">
+            <label htmlFor="name">Name</label>
+            <input type="text" name='name' placeholder="Your name" id='name' required />
+          </div>
+          <div className="form-field">
+            <label htmlFor="email">Email ID</label>
+            <input type="email" name='email' placeholder="you@example.com" id='email' required />
+          </div>
+          <div className="form-field">
+            <label htmlFor="num">Mobile number</label>
+            <input type="tel" name='no' placeholder="Your mobile number" id='num' required />
+          </div>
+          <button className='hover_button' type="submit">Submit</button>
+        </form>
+      </div>
     </>
   )
 }

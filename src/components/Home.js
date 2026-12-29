@@ -1,12 +1,31 @@
 import React from 'react'
-import Personal from './images/Personal.jpg'
-import linkedin from './images/linked.png'
-import insta from './images/insta.png'
-import fb from './images/fb.png'
-import Pic from './images/Pic.jpeg'
-import github from './images/github1.png'
+import IMG1 from './images/IMG1.png'
 import Typed from 'typed.js';
 import { useNavigate } from 'react-router-dom';
+
+
+const socialLinks = [
+  {
+    href: 'https://www.linkedin.com/in/ravi-prasad-gupta/',
+    favicon: 'https://www.google.com/s2/favicons?domain=linkedin.com&sz=64',
+    label: 'LinkedIn',
+  },
+  {
+    href: 'https://www.instagram.com/ravigupta7727/?hl=en',
+    favicon: 'https://www.google.com/s2/favicons?domain=instagram.com&sz=64',
+    label: 'Instagram',
+  },
+  {
+    href: 'https://www.facebook.com/profile.php?id=100014389154807',
+    favicon: 'https://www.google.com/s2/favicons?domain=facebook.com&sz=64',
+    label: 'Facebook',
+  },
+  {
+    href: 'https://github.com/ravi9879',
+    favicon: 'https://www.google.com/s2/favicons?domain=github.com&sz=64',
+    label: 'GitHub',
+  },
+];
 
 function Portfolio() {
 
@@ -47,8 +66,7 @@ function Portfolio() {
   return (
     <>
       <div className='flex-1'>
-        <img src={Pic} alt={Personal} className='personal' />
-        {/* <img src={Personal} alt={Personal} className='personal' /> */}
+        <img src={IMG1} alt="Ravi Prasad Gupta" className='personal' />
         <div className='flex-2'>
           <h2>Hi , I am <span>Ravi Prasad Gupta. </span></h2>
           <h2>I am a Passionate <span ref={el} /> </h2>
@@ -58,10 +76,11 @@ function Portfolio() {
           </button>
           <button className='hover_button' onClick={connect} >Connect To Me</button>
           <footer>
-            <a href='https://www.linkedin.com/in/ravi-prasad-gupta/'><img src={linkedin} alt={linkedin} className='all' /></a>
-            <a href='https://www.instagram.com/ravigupta7727/?hl=en'><img src={insta} alt={insta} className='all' /></a>
-            <a href='https://www.facebook.com/profile.php?id=100014389154807'><img src={fb} alt={fb} className='all' /></a>
-            <a href='https://github.com/ravi9879'><img src={github} alt={github} className='all' /></a>
+            {socialLinks.map(({ href, favicon, label }) => (
+              <a key={label} href={href} target='_blank' rel='noreferrer'>
+                <img src={favicon} alt={`${label} favicon`} className='all' />
+              </a>
+            ))}
           </footer>  
         </div>
 
