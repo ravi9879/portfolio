@@ -72,7 +72,7 @@ function Portfolio() {
           <h2>I am a Passionate <span ref={el} /> </h2>
           <button className='hover_button'>
             {/* <a href='https://drive.google.com/file/d/1cIZuBQ7z8KKMouWDVmh5AkdabtDro1Mc/view?usp=sharing'>Download Resume</a> */}
-            <a target='_blank' rel='noreferrer' href='https://drive.google.com/file/d/1yH7PeQvYzDcPHjRJAzD33jWiPtIItSHQ/view'>Download Resume</a>
+            <a target='_blank' rel='noreferrer' href='https://drive.google.com/file/d/13Y1hpyE4LhanOGnQ69IWhs4CyvdI3X66/view?usp=sharing'>Download Resume</a>
           </button>
           <button className='hover_button' onClick={connect} >Connect To Me</button>
           <footer>
